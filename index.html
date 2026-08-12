@@ -1,0 +1,213 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>LaptopLens - Smart Laptop Buying Assistant</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<!-- Header -->
+<header id="home">
+<div class="logo">
+💻 LaptopLens
+</div>
+<nav>
+<a href="#home">Home</a>
+<a href="#laptops">Laptops</a>
+<a href="#compare">Compare</a>
+<a href="#contact">Contact</a>
+</nav>
+</header>
+<!-- Hero Section -->
+ </section> <!-- End of Hero Section -->
+<!-- Paste the Budget Section Here -->
+<section class="container">
+<h2 class="title">Choose Your Budget</h2>
+<div class="cards">
+<div class="card" onclick="budgetInfo('20')">
+<div class="card-content">
+<h3>₹20K - ₹30K</h3>
+<p>Student</p>
+</div>
+</div>
+<div class="card" onclick="budgetInfo('50')">
+<div class="card-content">
+<h3>₹30K - ₹50K</h3>
+<p>Programming</p>
+</div>
+</div>
+<div class="card" onclick="budgetInfo('70')">
+<div class="card-content">
+<h3>₹50K - ₹70K</h3>
+<p>Gaming</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Featured Laptops Starts Here -->
+<section class="container" id="laptops">
+<section class="hero">
+<h1>Find Your Perfect Laptop</h1>
+<p>
+Choose the best laptop based on your budget,
+performance and daily needs.
+</p>
+<button class="btn"
+onclick="document.getElementById('laptops').scrollIntoView({behavior:'smooth'})">
+Explore Now
+</button>
+</section>
+<!-- Featured Laptops -->
+<section class="container" id="laptops">
+<h2 class="title">
+Featured Laptops
+</h2>
+<div class="cards">
+<!-- ASUS -->
+<div class="card">
+<img src="images/asus.png"alt="ASUS Vivobook">
+<div class="card-content">
+<h3>ASUS Vivobook 15</h3>
+<p>Ryzen 5 7530U</p>
+<p>16GB RAM | 512GB SSD</p>
+<div class="rating">
+⭐⭐⭐⭐⭐ 9.5
+</div>
+<div class="price">
+₹54,990
+</div>
+<button class="view-btn"
+onclick="showLaptop('asus')">
+View Details
+</button>
+</div>
+</div>
+<!-- Lenovo -->
+<div class="card">
+<img src="images/lenova.png">
+<div class="card-content">
+<h3>Lenovo IdeaPad Slim 3</h3>
+<p>Intel Core i5</p>
+<p>16GB RAM | 512GB SSD</p>
+<div class="rating">
+⭐⭐⭐⭐☆ 9.3
+</div>
+<div class="price">
+₹56,490
+</div>
+<button class="view-btn"
+onclick="showLaptop('lenovo')">
+View Details
+</button>
+</div>
+</div>
+<!-- Acer -->
+<div class="card">
+<img src="images/1000145596.png">
+<div class="card-content">
+<h3>Acer Aspire 5</h3>
+<p>Ryzen 7 7730U</p>
+<p>16GB RAM | 512GB SSD</p>
+<div class="rating">
+⭐⭐⭐⭐☆ 9.2
+</div>
+<div class="price">
+₹58,990
+</div>
+<button class="view-btn"
+onclick="showLaptop('acer')">
+View Details
+</button>
+</div>
+</div>
+</div>
+</section>
+<!-- Why Choose LaptopLens -->
+<section class="container">
+<h2 class="title">Why Choose LaptopLens?</h2>
+<div class="cards">
+<div class="card" onclick="featureDetails('budget')">
+<div class="card-content">
+<h3>💰 Budget Friendly</h3>
+<p>Get the best laptop within your budget.</p>
+</div>
+</div>
+<div class="card" onclick="featureDetails('performance')">
+<div class="card-content">
+<h3>⚡ High Performance</h3>
+<p>Recommendations based on CPU, RAM and SSD.</p>
+</div>
+</div>
+<div class="card" onclick="featureDetails('guide')">
+<div class="card-content">
+<h3>📘 Buying Guide</h3>
+<p>Know what to buy and what to avoid.</p>
+</div>
+</div>
+</div>
+</section>
+<!-- Compare Section -->
+<section class="container" id="compare">
+<h2 class="title">Laptop Comparison</h2>
+<table>
+<tr>
+<th>Feature</th>
+<th>ASUS</th>
+<th>Lenovo</th>
+<th>Acer</th>
+</tr>
+<tr>
+<td>Processor</td>
+<td>Ryzen 5</td>
+<td>Core i5</td>
+<td>Ryzen 7</td>
+</tr>
+<tr>
+<td>RAM</td>
+<td>16GB</td>
+<td>16GB</td>
+<td>16GB</td>
+</tr>
+<tr>
+<td>Storage</td>
+<td>512GB SSD</td>
+<td>512GB SSD</td>
+<td>512GB SSD</td>
+</tr>
+<tr>
+<td>Display</td>
+<td>IPS</td>
+<td>IPS</td>
+<td>IPS</td>
+</tr>
+<tr>
+<td>Rating</td>
+<td>⭐⭐⭐⭐⭐</td>
+<td>⭐⭐⭐⭐☆</td>
+<td>⭐⭐⭐⭐☆</td>
+</tr>
+</table>
+</section>
+<!-- Contact -->
+<section class="container" id="contact">
+<h2 class="title">Contact Us</h2>
+<p>📧 Email : laptoplens@gmail.com</p>
+<p>📱 Phone : +91 9876543210</p>
+<p>📍 Location : Tiruppur, Tamil Nadu</p>
+</section>
+<!-- Popup -->
+<div id="popup" class="popup">
+<div class="popup-content">
+<span class="close" onclick="closePopup()">&times;</span>
+<h2 id="title"></h2>
+<p id="details"></p>
+</div>
+</div>
+<!-- Footer -->
+<footer>
+<p>© 2026 LaptopLens | Smart Laptop Buying Assistant</p>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
